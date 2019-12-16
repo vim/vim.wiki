@@ -16,3 +16,20 @@ Key mappings for popup window:
 <img src="https://user-images.githubusercontent.com/6266600/64166855-3db8d000-ce48-11e9-87ac-5773d201e11c.png" width="480"/>
 </p>
 </dl>
+
+## Fuzzy finder tool in popup window
+
+An efficient fuzzy finder that helps to locate files, buffers, mrus, gtags, etc., on the fly.   
+Plugin: [LeaderF](https://github.com/Yggdroot/LeaderF).
+
+Usage: `:Leaderf file --popup`  
+
+Key mappings for popup window:
+- `Ctrl-J`, `Ctrl-K`: scrolls down and up in the search window
+- `Ctrl-P`: preview the result
+- `Ctrl-Down`, `Ctrl-Up`: scrolls down and up in preview window
+- `<CR>`: accept the result
+
+**Screenshot**
+
+![LeaderF](https://github.com/Yggdroot/Images/blob/master/leaderf/leaderf_file.gif)
