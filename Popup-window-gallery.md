@@ -36,7 +36,7 @@ Key mappings for popup window:
 
 ## vim-quickui
 
-![](https://skywind3000.github.io/images/p/quickui/context2.png) provides a rich set of TUI widgets for vim 8.2, including
+![vim-quickui](https://github.com/skywind3000/vim-quickui) provides a rich set of TUI widgets for vim 8.2, including
 
 - a well designed menu: 
 
