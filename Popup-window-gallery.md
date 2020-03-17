@@ -50,7 +50,7 @@ Key mappings for popup window:
 
 ![](https://skywind3000.github.io/images/p/quickui/preview.png)
 
-- a context menu to organize lsp actions:
+- a context menu to organize lsp commands:
 
 ![](https://skywind3000.github.io/images/p/quickui/context2.png)
 
