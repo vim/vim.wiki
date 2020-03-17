@@ -33,3 +33,27 @@ Key mappings for popup window:
 **Screenshot**
 
 ![LeaderF](https://github.com/Yggdroot/Images/blob/master/leaderf/leaderf_file.gif)
+
+## vim-quickui
+
+![](https://skywind3000.github.io/images/p/quickui/context2.png) provides a rich set of TUI widgets for vim 8.2, including
+
+- a well designed menu: 
+
+![](https://skywind3000.github.io/images/p/quickui/screenshot.gif)
+
+- a carefully colored listbox: 
+
+![](https://skywind3000.github.io/images/p/quickui/listbox.png)
+
+- a preview window to peek definitions:
+
+![](https://skywind3000.github.io/images/p/quickui/preview.png)
+
+- a context menu to organize lsp actions:
+
+![](https://skywind3000.github.io/images/p/quickui/context2.png)
+
+- with different colorschemes and borders:
+
+![](https://skywind3000.github.io/images/p/quickui/colors.png)
