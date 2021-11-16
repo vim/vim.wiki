@@ -18,4 +18,19 @@ $ ./vim 2> asan log
 If a memory error is found (overflow, use of free memory…) the file asan.log should contain useful information.
 
 # Creating a GDB stack trace
-(to be documented)
+```
+$ make clean
+$ make distclean
+$ sed -i 's/#ABORT_CFLAGS = -DABORT_ON_INTERNAL_ERROR/ABORT_CFLAGS = -DABORT_ON_INTERNAL_ERROR/ ; s/#CFLAGS = -g$/CFLAGS = -g -O0/ ; s@#STRIP = /bin/true@STRIP = /bin/true@' src/Makefile
+$ make
+$ gdb -q --args /path/to/vim/binary -Nu NONE -S /tmp/crash.vim
+(gdb) set logging on
+# start Vim so that it crashes
+(gdb) run
+# Print the backtrace.
+# If it's too long, it will be printed in a pager.
+# If so, press Enter repeatedly to scroll until you reach the bottom of the pager.
+(gdb) bt full
+(gdb) quit
+# the backtrace should be in gdb.txt
+```
