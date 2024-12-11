@@ -1,6 +1,6 @@
 <div align=center>
 
-This is a community-driven list of useful vim9script powered plugins, utilities, and libraries. Legacy vimscript plugins are not listed here.
+This is a community-driven list of useful vim9script powered plugins, utilities, and libraries [originally collected here](https://github.com/saccarosium/awesome-vim9). Legacy vimscript plugins are not listed.
 
 </div>
 
